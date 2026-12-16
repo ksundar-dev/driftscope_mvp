@@ -1,0 +1,324 @@
+{
+  "config": {
+    "model_seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_cal": 32,
+    "n_bug": 5,
+    "n_clean": 30,
+    "k": 5.0,
+    "delta": 0.1,
+    "planner": "rules",
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "runtime_seconds": 333
+  },
+  "n_clean_builds": 90,
+  "n_bug_builds": 75,
+  "gate": {
+    "parity": {
+      "far": 0.0,
+      "far_setting_level": 0.0,
+      "tpr": {
+        "norm": 0.0,
+        "softmax": 0.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "setting_flag_rates": {
+        "norm": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 0.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 0.0,
+          "T=256, B=1": 0.0,
+          "T=256, B=4": 0.0,
+          "T=512, B=1": 0.0,
+          "T=512, B=4": 0.0
+        },
+        "softmax": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 0.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 0.0,
+          "T=256, B=1": 0.0,
+          "T=256, B=4": 0.0,
+          "T=512, B=1": 0.0,
+          "T=512, B=4": 0.0
+        },
+        "kv_cache": {
+          "T=32, B=1": 1.0,
+          "T=32, B=4": 1.0,
+          "T=128, B=1": 1.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "rope": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 0.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 0.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "mask": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 1.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 0.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 0.0,
+          "T=512, B=4": 1.0
+        }
+      },
+      "tpr_pooled": 0.6,
+      "J": 0.6,
+      "kinds_detected_80": 3
+    },
+    "regression": {
+      "far": 0.0,
+      "far_setting_level": 0.0,
+      "tpr": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "setting_flag_rates": {
+        "norm": {
+          "T=32, B=1": 1.0,
+          "T=32, B=4": 1.0,
+          "T=128, B=1": 1.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "softmax": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 0.0,
+          "T=128, B=1": 1.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "kv_cache": {
+          "T=32, B=1": 1.0,
+          "T=32, B=4": 1.0,
+          "T=128, B=1": 1.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "rope": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 0.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 0.0,
+          "T=256, B=1": 1.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 1.0,
+          "T=512, B=4": 1.0
+        },
+        "mask": {
+          "T=32, B=1": 0.0,
+          "T=32, B=4": 1.0,
+          "T=128, B=1": 0.0,
+          "T=128, B=4": 1.0,
+          "T=256, B=1": 0.0,
+          "T=256, B=4": 1.0,
+          "T=512, B=1": 0.06666666666666667,
+          "T=512, B=4": 1.0
+        }
+      },
+      "tpr_pooled": 1.0,
+      "J": 1.0,
+      "kinds_detected_80": 5
+    }
+  },
+  "baselines": {
+    "cos_deficit": {
+      "description": "cosine vs reference (flag if cosine < T)",
+      "best_hindsight": {
+        "threshold": 7.984022702905991e-05,
+        "tpr": 0.6666666666666666,
+        "far": 0.0,
+        "J": 0.6666666666666666,
+        "tpr_by_kind": {
+          "norm": 0.3333333333333333,
+          "softmax": 0.0,
+          "kv_cache": 1.0,
+          "rope": 1.0,
+          "mask": 1.0
+        }
+      },
+      "rule_of_thumb_0.98": {
+        "tpr": 0.2,
+        "far": 0.0,
+        "tpr_by_kind": {
+          "norm": 0.0,
+          "softmax": 0.0,
+          "kv_cache": 0.0,
+          "rope": 0.0,
+          "mask": 1.0
+        }
+      }
+    },
+    "rel_vs_good": {
+      "description": "relative error vs last-known-good (flag if > T)",
+      "best_hindsight": {
+        "threshold": 0.0004781975656969051,
+        "tpr": 1.0,
+        "far": 0.0,
+        "J": 1.0,
+        "tpr_by_kind": {
+          "norm": 1.0,
+          "softmax": 1.0,
+          "kv_cache": 1.0,
+          "rope": 1.0,
+          "mask": 1.0
+        }
+      }
+    },
+    "cos_cal": {
+      "description": "global cosine threshold calibrated from known-good builds",
+      "far": 0.0,
+      "tpr": 0.6,
+      "tpr_by_kind": {
+        "norm": 0.0,
+        "softmax": 0.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      }
+    },
+    "rel_cal": {
+      "description": "global relative-error-vs-last-known-good threshold calibrated from known-good builds",
+      "far": 0.0,
+      "tpr": 1.0,
+      "tpr_by_kind": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      }
+    }
+  },
+  "localization": {
+    "parity": {
+      "layer_exact": {
+        "norm": null,
+        "softmax": null,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "layer_within_1": {
+        "norm": null,
+        "softmax": null,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "onset_ok": {
+        "rope": 1.0
+      },
+      "layer_exact_pooled": 1.0
+    },
+    "regression": {
+      "layer_exact": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "layer_within_1": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "onset_ok": {
+        "rope": 1.0
+      },
+      "layer_exact_pooled": 1.0
+    }
+  },
+  "agent": {
+    "parity": {
+      "cause_correct": {
+        "norm": null,
+        "softmax": null,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "layer_correct": {
+        "norm": null,
+        "softmax": null,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "mean_stage1_runs": {
+        "norm": null,
+        "softmax": null,
+        "kv_cache": 2.0,
+        "rope": 3.0,
+        "mask": 1.0
+      },
+      "cause_correct_pooled": 1.0,
+      "layer_correct_pooled": 1.0
+    },
+    "regression": {
+      "cause_correct": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "layer_correct": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 1.0,
+        "rope": 1.0,
+        "mask": 1.0
+      },
+      "mean_stage1_runs": {
+        "norm": 1.0,
+        "softmax": 1.0,
+        "kv_cache": 2.0,
+        "rope": 3.0,
+        "mask": 1.2666666666666666
+      },
+      "cause_correct_pooled": 1.0,
+      "layer_correct_pooled": 1.0
+    }
+  },
+  "effect_size_vs_good": {
+    "norm": 0.002094809831127638,
+    "softmax": 0.0005198079423489682,
+    "kv_cache": 0.004754437421190115,
+    "rope": 0.04274516278398493,
+    "mask": 0.21447527258125848
+  }
+}
