@@ -1,0 +1,8 @@
+{
+  "min_participants": 3,
+  "p1_share_all_correct_with_driftscope_view": 0.6,
+  "p2_accuracy_gain_driftscope_over_baseline": 0.2,
+  "p3_share_would_try_on_own_system": 0.4,
+  "p4_median_clarity_rating_at_least": 4,
+  "note": "Edit these numbers BEFORE contacting any participant, then do not change them."
+}

@@ -1,0 +1,23 @@
+{
+  "case1": {
+    "truth": "normal",
+    "kind": null,
+    "layer": null,
+    "driftscope_flagged": false,
+    "driftscope_status": "no_flag"
+  },
+  "case2": {
+    "truth": "bug",
+    "kind": "norm",
+    "layer": 1,
+    "driftscope_flagged": true,
+    "driftscope_status": "confirmed"
+  },
+  "case3": {
+    "truth": "bug",
+    "kind": "rope",
+    "layer": 3,
+    "driftscope_flagged": true,
+    "driftscope_status": "confirmed"
+  }
+}

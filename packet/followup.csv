@@ -1,0 +1,4 @@
+participant,would_try,clarity,comments
+P1,yes,4,Wants transparent noise-floor calibration; reproducible isolation that avoids false attribution when stages interact; mapping to code/config/RTL nodes; low runtime overhead; runs in-house (sensitive pre-release configs)
+P2,maybe,4,Wants to see how the 32 variations are chosen to represent real-world jitter; automated checks must not miss edge cases on target hardware; per-token plot dense; runs in-house
+P3,maybe,4,Wants noise-floor variations defined on real workloads/weights not synthetic; swap-back must not distort timing or fused-op behavior; agreement with end-to-end accuracy checks; clearer noise-floor units; runs in-house
